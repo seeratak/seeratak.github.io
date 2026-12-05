@@ -1,1 +1,0 @@
-# seeratak.github.io
