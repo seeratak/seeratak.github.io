@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سيرتك — سيرة ذاتية احترافية في 24 ساعة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* خطة التصميم: أزرق داكن واثق + لمسة ذهبية للأزرار، خط Cairo، بطاقات بسيطة، موبايل أولاً */
+:root{--bg:#f7f8fb;--card:#fff;--ink:#14213d;--muted:#5b6478;--brand:#1d3557;--accent:#f4a300;--line:#e3e6ee;--ok:#1a7f4b}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1524;--card:#18203a;--ink:#eef1f8;--muted:#a7b0c4;--brand:#8fb3e8;--accent:#ffb627;--line:#2a3452;--ok:#4fd18b}}
+*{box-sizing:border-box}body{margin:0;font-family:Cairo,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+.wrap{max-width:1000px;margin:auto;padding:0 18px}h1,h2,h3{line-height:1.3;margin:0 0 .5em}section{padding:56px 0}
+.btn{display:inline-block;background:var(--accent);color:#1a1300;font-weight:800;padding:14px 26px;border-radius:12px;text-decoration:none;border:0;font-size:1.05rem;cursor:pointer;font-family:inherit}
+.btn.alt{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--brand);color:#fff}@media (prefers-color-scheme:dark){header{background:#1d2a4a}}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}.logo{font-weight:800;font-size:1.4rem}.logo span{color:var(--accent)}
+.hero{padding:40px 0 64px}.hero h1{font-size:clamp(1.8rem,5vw,2.8rem)}.hero p{font-size:1.15rem;opacity:.9;max-width:600px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 28px}.badges div{background:rgba(255,255,255,.12);padding:6px 14px;border-radius:30px;font-size:.95rem}
+</style>
+<header>
+  <div class="wrap">
+    <div class="nav"><div class="logo">سيرت<span>ك</span></div><a class="btn" href="#order" style="padding:8px 18px;font-size:.95rem">اطلب الآن</a></div>
+    <div class="hero">
+      <h1>سيرة ذاتية احترافية تفتح لك أبواب الشغل</h1>
+      <p>نكتب لك CV بالعربي والإنجليزي، مرتّب ومتوافق مع أنظمة فرز الشركات (ATS)، وتستلمه خلال 24 ساعة.</p>
+      <div class="badges"><div>✓ تسليم خلال 24 ساعة</div><div>✓ تعديل مجاني</div><div>✓ الدفع فودافون كاش</div></div>
+      <a class="btn" href="#order">ابدأ طلبك ←</a>
+    </div>
+  </div>
+</header>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}.step b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--brand);color:var(--bg);margin-bottom:10px}
+.step p{color:var(--muted);margin:0}
+</style>
+<section>
+  <div class="wrap">
+    <h2>إزاي بنشتغل؟</h2>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>اختار الباقة</h3><p>اختار الباقة المناسبة واملأ بياناتك في النموذج.</p></div>
+      <div class="step"><b>2</b><h3>ادفع بسهولة</h3><p>حوّل المبلغ فودافون كاش على رقم <b dir="ltr" style="all:unset;font-weight:800;color:var(--ink)">01018841552</b> وابعت صورة التحويل على واتساب.</p></div>
+      <div class="step"><b>3</b><h3>استلم سيرتك</h3><p>تستلم الـ CV ملف PDF و Word خلال 24 ساعة على واتساب.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.plan.best{border:2px solid var(--accent);position:relative}.plan.best::before{content:"الأكثر طلبًا";position:absolute;top:-13px;right:20px;background:var(--accent);color:#1a1300;font-size:.85rem;font-weight:800;padding:2px 12px;border-radius:20px}
+.price{font-size:2.2rem;font-weight:800;color:var(--brand)}.price small{font-size:1rem;color:var(--muted)}
+.plan ul{padding:0;list-style:none;margin:14px 0 22px;flex:1}.plan li{padding:4px 0}.plan li::before{content:"✓ ";color:var(--ok);font-weight:800}
+</style>
+<section id="plans" style="background:var(--card);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <h2>الباقات والأسعار</h2>
+    <div class="plans">
+      <div class="plan"><h3>أساسية</h3><div class="price">149 <small>جنيه</small></div><ul><li>CV بلغة واحدة</li><li>تصميم نظيف متوافق ATS</li><li>تعديل واحد مجاني</li></ul><a class="btn alt" href="#order" data-plan="أساسية - 149 جنيه">اختار</a></div>
+      <div class="plan best"><h3>احترافية</h3><div class="price">249 <small>جنيه</small></div><ul><li>CV عربي + إنجليزي</li><li>خطاب تقديم (Cover Letter)</li><li>تعديلين مجانًا</li></ul><a class="btn" href="#order" data-plan="احترافية - 249 جنيه">اختار</a></div>
+      <div class="plan"><h3>كاملة</h3><div class="price">399 <small>جنيه</small></div><ul><li>كل مميزات الاحترافية</li><li>تحسين بروفايل LinkedIn</li><li>تسليم خلال 12 ساعة</li></ul><a class="btn alt" href="#order" data-plan="كاملة - 399 جنيه">اختار</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:14px;max-width:640px}
+label{font-weight:600;display:grid;gap:6px}input,select,textarea{font:inherit;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.note{color:var(--muted);font-size:.9rem}
+</style>
+<section id="order">
+  <div class="wrap">
+    <h2>اطلب سيرتك الآن</h2>
+    <p class="note">املأ البيانات واضغط الزر — هيفتح واتساب برسالة جاهزة فيها طلبك.</p>
+    <form id="f">
+      <label>الباقة<select id="plan"><option>أساسية - 149 جنيه</option><option selected>احترافية - 249 جنيه</option><option>كاملة - 399 جنيه</option></select></label>
+      <label>الاسم بالكامل<input id="name" required></label>
+      <label>الوظيفة اللي بتقدّم عليها<input id="job" required placeholder="مثال: محاسب، خدمة عملاء، مهندس"></label>
+      <label>المؤهل الدراسي<input id="edu" placeholder="مثال: بكالوريوس تجارة 2023"></label>
+      <label>الخبرات (لو موجودة)<textarea id="exp" rows="3" placeholder="اكتب الشركات والمدة باختصار، أو اكتب: بدون خبرة"></textarea></label>
+      <label>المهارات واللغات<textarea id="skills" rows="2"></textarea></label>
+      <button class="btn" type="submit">إرسال الطلب على واتساب</button>
+      <p class="note" id="msg"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}summary{font-weight:600;cursor:pointer}details p{color:var(--muted);margin:.6em 0 0}
+footer{text-align:center;padding:30px;color:var(--muted);font-size:.9rem}
+</style>
+<section>
+  <div class="wrap">
+    <h2>أسئلة شائعة</h2>
+    <details><summary>أنا لسه متخرج ومعنديش خبرة، ينفع؟</summary><p>أكيد. بنركّز على دراستك ومشاريعك والكورسات والمهارات عشان سيرتك تبان قوية.</p></details>
+    <details><summary>بستلم الملف إزاي؟</summary><p>على واتساب بصيغة PDF وكمان Word عشان تقدر تعدّل عليه بعدين.</p></details>
+    <details><summary>لو مش عاجبني؟</summary><p>كل باقة فيها تعديلات مجانية لحد ما تكون راضي.</p></details>
+  </div>
+</section>
+<footer>© سيرتك — كتابة سير ذاتية احترافية</footer>
+
+<script>
+// ⚠️ غيّر الرقم ده لرقم واتساب بتاعك (بالكود الدولي من غير +) — مثال: 201012345678
+const WHATSAPP = "201018841552";
+document.querySelectorAll("[data-plan]").forEach(a=>a.addEventListener("click",()=>{document.getElementById("plan").value=a.dataset.plan}));
+document.getElementById("f").addEventListener("submit",e=>{
+  e.preventDefault();const v=id=>document.getElementById(id).value.trim();
+  const text=`طلب سيرة ذاتية جديد\nالباقة: ${v("plan")}\nالاسم: ${v("name")}\nالوظيفة: ${v("job")}\nالمؤهل: ${v("edu")}\nالخبرات: ${v("exp")}\nالمهارات: ${v("skills")}`;
+  const url=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+  document.getElementById("msg").innerHTML=`لو واتساب ما فتحش، <a href="${url}">اضغط هنا</a>.`;
+  location.href=url;
+});
+</script>
+</body>
+</html>
